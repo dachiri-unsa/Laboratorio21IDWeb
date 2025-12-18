@@ -37,10 +37,3 @@ class Circulo(Figura):
         return math.pi * self.radio ** 2
     def __str__(self):
         return "Circulo" + super().__str__()
-figuras = [
-    Rectangulo(4,3),
-    Triangulo(4,3),
-    Circulo(4)
-]
-for figura in figuras:
-    print(figura,"\n")
